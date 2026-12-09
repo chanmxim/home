@@ -1,6 +1,6 @@
 # 01 - Terminal World
 
-## Vision
+## Description
 
 Terminal turn-based game with a simple grid-based world made of ASCII characters, containing a house, player, grass and world boundaries. The player should be able to move around the house, but restricted from going beyond world boundaries.
 
